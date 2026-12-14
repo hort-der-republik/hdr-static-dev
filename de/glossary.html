@@ -1,0 +1,676 @@
+<!DOCTYPE HTML>
+<html class="h-full" lang="de">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      <meta  charset="utf-8">
+      <meta  name="viewport" content="width=device-width, initial-scale=1">
+      <meta  name="robots" content="noindex">
+      <link  rel="icon" href="/hdr-static-dev/images/logo.png" sizes="any">
+      <title >Projekt-Glossar zum Datenmodell</title>
+      <link  rel="canonical" href="https://hort-der-republik.github.io/hdr-static-dev/de/glossary.html">
+      <link  rel="alternate" hreflang="de" href="https://hort-der-republik.github.io/hdr-static-dev/de/glossary.html">
+      <link  rel="alternate" hreflang="en" href="https://hort-der-republik.github.io/hdr-static-dev/en/glossary.html">
+      <link  rel="alternate" hreflang="x-default" href="https://hort-der-republik.github.io/hdr-static-dev/de/glossary.html">
+      <meta  name="description" content="Karl Kraus: Der Hort der Republik – Digitale Genetische Edition">
+      <meta  property="og:type" content="website">
+      <meta  property="og:title" content="HdR Digitale Edition">
+      <meta  property="og:description" content="Karl Kraus: Der Hort der Republik – Digitale Genetische Edition">
+      <meta  property="og:site_name" content="HdR Digitale Edition">
+      <meta  property="og:image" content="https://hort-der-republik.github.io/hdr-static-dev/images/logo.png">
+      <link  rel="stylesheet" href="/hdr-static-dev/css/index.css?v=e000a13c9ac66a6b31aa1b5fc1e63e69a319ecbf"><script  type="importmap">{"imports": {"/hdr-static-dev/js/main.js": "/hdr-static-dev/js/main.js?v=e000a13c9ac66a6b31aa1b5fc1e63e69a319ecbf"}}</script><script  type="module" src="/hdr-static-dev/js/main.js?v=e000a13c9ac66a6b31aa1b5fc1e63e69a319ecbf"></script></head>
+   <body class="flex min-h-full flex-col"><a  class="sr-only focus:not-sr-only focus:absolute focus:start-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2" href="#main">Zum Inhalt springen</a><header  class="py-4 border-b border-gray-200">
+         <div class="container flex flex-wrap items-center gap-x-4"><a class="me-auto py-2 text-xl text-gray-900 no-underline hover:text-gray-700 sm:me-0" href="/hdr-static-dev/de/index.html">HdR Digitale Edition</a><div class="order-last w-full sm:order-none sm:me-auto sm:w-auto lg:me-0"><span class="uppercase text-sm py-0.5 px-1.5 rounded-md bg-[#333333] text-white">beta</span></div>
+            <div class="hidden lg:order-last lg:flex gap-1" role="group" aria-label="Sprache"><a class="rounded-md px-2 py-1 uppercase no-underline hover:bg-gray-200 hover:text-gray-900 aria-[current=page]:bg-gray-200 aria-[current=page]:font-semibold aria-[current=page]:text-gray-900 text-gray-600" href="/hdr-static-dev/de/glossary.html" hreflang="de" lang="de" title="Deutsch" aria-current="page">de</a><a class="rounded-md px-2 py-1 uppercase no-underline hover:bg-gray-200 hover:text-gray-900 aria-[current=page]:bg-gray-200 aria-[current=page]:font-semibold aria-[current=page]:text-gray-900 text-gray-600" href="/hdr-static-dev/en/glossary.html" hreflang="en" lang="en" title="English">en</a></div>
+            <nav aria-label="Hauptnavigation" class="hidden lg:flex lg:grow" id="nav-main">
+               <ul class="flex items-center gap-4">
+                  <li class="relative"><button class="flex items-center gap-1 py-2 text-gray-600 hover:text-gray-900" type="button" data-toggle="dropdown" aria-controls="menu-project" aria-expanded="false"><span>Projekt</span><i class="icon-[lucide--chevron-down] text-xs" aria-hidden="true"></i></button><ul id="menu-project" class="hidden absolute start-0 top-full z-40 min-w-48 rounded-md border border-gray-200 bg-white py-1 shadow-lg">
+                        <li><a class="block px-4 py-2 text-gray-900 no-underline hover:bg-gray-100 aria-[current=page]:font-semibold" href="/hdr-static-dev/de/about.html">Über das Projekt</a></li>
+                        <li><a class="block px-4 py-2 text-gray-900 no-underline hover:bg-gray-100 aria-[current=page]:font-semibold" href="/hdr-static-dev/de/glossary.html" aria-current="page">Glossar</a></li>
+                     </ul>
+                  </li>
+                  <li><a class="block py-2 text-gray-600 no-underline hover:text-gray-900 aria-[current=page]:text-gray-900 aria-[current=page]:font-semibold" href="/hdr-static-dev/de/imprint.html">Impressum</a></li>
+               </ul>
+            </nav>
+            <nav aria-label="Hauptnavigation" class="lg:hidden"><button class="btn btn-outline" type="button" data-dialog="nav-drawer" aria-haspopup="dialog" aria-controls="nav-drawer" aria-label="Navigation ein-/ausblenden"><i class="icon-[lucide--menu] text-xl" aria-hidden="true"></i></button><dialog id="nav-drawer" class="drawer" aria-label="Menü">
+                  <div class="flex min-h-full flex-col gap-4 p-4">
+                     <form method="dialog" class="flex h-11 items-center justify-end"><button class="btn btn-outline" type="submit" aria-label="Menü schließen"><i class="icon-[lucide--x] text-xl" aria-hidden="true"></i></button></form>
+                     <ul class="flex flex-col gap-1">
+                        <li class="relative"><button class="flex items-center gap-1 py-2 text-gray-600 hover:text-gray-900" type="button" data-toggle="dropdown" aria-controls="drawer-menu-project" aria-expanded="false"><span>Projekt</span><i class="icon-[lucide--chevron-down] text-xs" aria-hidden="true"></i></button><ul id="drawer-menu-project" class="hidden border-s border-gray-200">
+                              <li><a class="block px-4 py-2 text-gray-900 no-underline hover:bg-gray-100 aria-[current=page]:font-semibold" href="/hdr-static-dev/de/about.html">Über das Projekt</a></li>
+                              <li><a class="block px-4 py-2 text-gray-900 no-underline hover:bg-gray-100 aria-[current=page]:font-semibold" href="/hdr-static-dev/de/glossary.html" aria-current="page">Glossar</a></li>
+                           </ul>
+                        </li>
+                        <li><a class="block py-2 text-gray-600 no-underline hover:text-gray-900 aria-[current=page]:text-gray-900 aria-[current=page]:font-semibold" href="/hdr-static-dev/de/imprint.html">Impressum</a></li>
+                     </ul>
+                     <div class="flex border-t border-gray-200 pt-4 gap-1" role="group" aria-label="Sprache"><a class="rounded-md px-2 py-1 uppercase no-underline hover:bg-gray-200 hover:text-gray-900 aria-[current=page]:bg-gray-200 aria-[current=page]:font-semibold aria-[current=page]:text-gray-900 text-gray-600" href="/hdr-static-dev/de/glossary.html" hreflang="de" lang="de" title="Deutsch" aria-current="page">de</a><a class="rounded-md px-2 py-1 uppercase no-underline hover:bg-gray-200 hover:text-gray-900 aria-[current=page]:bg-gray-200 aria-[current=page]:font-semibold aria-[current=page]:text-gray-900 text-gray-600" href="/hdr-static-dev/en/glossary.html" hreflang="en" lang="en" title="English">en</a></div>
+                  </div>
+               </dialog>
+            </nav>
+         </div>
+      </header>
+      <main id="main" tabindex="-1" class="container flex grow flex-col gap-y-12 py-6">
+         <nav aria-label="Navigationspfad">
+            <ol class="breadcrumb">
+               <li><a href="index.html">HdR Digitale Edition</a></li>
+               <li aria-current="page">Projekt-Glossar zum Datenmodell</li>
+            </ol>
+         </nav>
+         <div class="prose max-w-5xl">
+            <h1>Projekt-Glossar zum Datenmodell</h1>
+            <p class="text-gray-600">Arbeitsfassung.</p>
+            <section id="faksimile" class="border-t border-gray-200 pt-6">
+               <h2>Faksimile</h2>
+               <div>
+                  <p>Digitale 2D-Repräsentation einer der Seiten / Ansichten eines <a class="ref " href="#traeger">Trägers</a>.</p>
+               </div>
+               <dl>
+                  <dt>Kategorien</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>Zur Publikation y/n</li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Identifikatoren</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>Foliierung, Paginierung</li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Kardinalität (Verhältnis zu anderen Begriffen)</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>Verhältnis zum <a class="ref " href="#traeger">Träger</a>: <span class="whitespace-nowrap">n:1</span> (meist <span class="whitespace-nowrap">2:1</span>)</li>
+                           <li>Verhältnis zur <a class="ref " href="#transkription">Transkription</a>: <span class="whitespace-nowrap">1:n</span> (meist <span class="whitespace-nowrap">1:1</span>)</li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Mapping auf externe Modelle</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>P. Sahle, Text-Rad: TextZ</li>
+                        </ul>
+                        </div>
+                     <div>
+                        
+                        <ul>
+                           <li>
+                              <a class="ref " href="https://www.edlex.de/index.php?title=Faksimile">
+                                 Faksimile
+                                 </a> (<a class="ref " href="#src-edlex">Edlex</a>)
+                              <span class="text-gray-600"> – weiterer Begriff</span></li>
+                           <li>
+                              <a class="ref " href="https://lexiconse.uantwerpen.be/lexicon/facsimile.html">
+                                 facsimile
+                                 </a> (<a class="ref " href="#src-lexiconse">LexiconSE</a>)
+                              <span class="text-gray-600"> – weiterer Begriff</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Baserow-Tabelle (Name und URL)</dt>
+                  <dd class="break-words">
+                     <div>
+                        <code class="before:content-none after:content-none">facs</code> – <a class="ref " href="https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5778/16532">https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5778/16532</a>
+                        </div>
+                  </dd>
+                  <dt>TEI-Element(e) im Projektschema</dt>
+                  <dd class="break-words">
+                     <div>
+                        <code class="before:content-none after:content-none">&lt;facsimile&gt;</code>, darin genested <code class="before:content-none after:content-none">&lt;surface&gt;</code> mit <code class="before:content-none after:content-none">&lt;zone&gt;</code> für Regionen/Zeilen und, bei Komposit-Trägern, weitere <code class="before:content-none after:content-none">&lt;surface&gt;</code>.
+                        </div>
+                  </dd>
+               </dl>
+            </section>
+            <section id="traeger" class="border-t border-gray-200 pt-6">
+               <h2>Träger</h2>
+               <div id="traeger-a">
+                  <p><span class="me-2 font-semibold">a.</span>Materieller Träger eines Texts (Dokument); individuelles Objekt mit mehreren möglichen
+                     Ansichten/Seiten (<a class="ref " href="#faksimile">Faksimile</a>).</p>
+               </div>
+               <div id="traeger-b">
+                  <p><span class="me-2 font-semibold">b.</span>(Projektintern, vom Datenmodell induziert) Immaterielle, rekonstruierte Entität, die
+                     zwei Faksimiles verbindet, die jeweils recto und verso des entsprechenden individuellen
+                     Objekts bilden würden.</p>
+               </div>
+               <dl>
+                  <dt>Kategorien</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>Zugehörigkeit zu einem <a class="ref " href="#teildossier">Teildossier</a></li>
+                           <li>Art und Zusammensetzung (Fahne, Fahne auf Makulatur, Zeitungsausschnitt, Kompositträger,
+                              ...)</li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Kardinalität (Verhältnis zu anderen Begriffen)</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>Verhältnis zum <a class="ref " href="#faksimile">Faksimile</a>: <span class="whitespace-nowrap">1:n</span> (meist <span class="whitespace-nowrap">1:2</span>)</li>
+                           <li>Verhältnis zum <a class="ref " href="#teildossier">Teildossier</a>: <span class="whitespace-nowrap">1..n:1</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Mapping auf externe Modelle</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>P. Sahle, Text-Rad: TextD</li>
+                           <li>F5 Item</li>
+                        </ul>
+                        </div>
+                     <div>
+                        
+                        <ul>
+                           <li>
+                              <a class="ref " href="http://e-editiones.ch/ontology/information-carrier#Carrier">
+                                 information carrier
+                                 </a> (<a class="ref " href="#src-eed">e-editiones</a>)
+                              <span class="text-gray-600"> – weiterer Begriff (<a href="#traeger-a">a.</a>)</span></li>
+                           <li>
+                              <a class="ref " href="http://purl.org/critical-edition-ontology#WitnessCarrier">
+                                 Witness Carrier
+                                 </a> (<a class="ref " href="#src-ceo">CEO</a>)
+                              <span class="text-gray-600"> – nahestehender Begriff (<a href="#traeger-a">a.</a>)</span></li>
+                           <li>
+                              <a class="ref " href="https://www.edlex.de/index.php?title=Texttr%C3%A4ger">
+                                 Textträger
+                                 </a> (<a class="ref " href="#src-edlex">Edlex</a>)
+                              <span class="text-gray-600"> – nahestehender Begriff (<a href="#traeger-a">a.</a>)</span></li>
+                           <li>
+                              <a class="ref " href="https://lexiconse.uantwerpen.be/lexicon/textCarrier.html">
+                                 text carrier
+                                 </a> (<a class="ref " href="#src-lexiconse">LexiconSE</a>)
+                              <span class="text-gray-600"> – nahestehender Begriff (<a href="#traeger-a">a.</a>)</span></li>
+                           <li>
+                              <a class="ref " href="https://lexiconse.uantwerpen.be/lexicon/document.html">
+                                 document
+                                 </a> (<a class="ref " href="#src-lexiconse">LexiconSE</a>)
+                              <span class="text-gray-600"> – nahestehender Begriff (<a href="#traeger-a">a.</a>)</span></li>
+                           <li>
+                              <a class="ref " href="https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-surfaceGrp.html">
+                                 <code class="before:content-none after:content-none">&lt;surfaceGrp&gt;</code>
+                                 </a> (<a class="ref " href="#src-tei">TEI</a>)
+                              <span class="text-gray-600"> – nahestehender Begriff (<a href="#traeger-b">b.</a>)</span></li>
+                           <li>
+                              <a class="ref " href="https://www.digitale-edition.at/o:konde.27">
+                                 Text / Dokument
+                                 </a> (<a class="ref " href="#src-konde">KONDE</a>)
+                              <span class="text-gray-600"> – nahestehender Begriff (<a href="#traeger-a">a.</a>)</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Baserow-Tabelle (Name und URL)</dt>
+                  <dd class="break-words">
+                     <div>
+                        <code class="before:content-none after:content-none">carriers</code> – <a class="ref " href="https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5784/16540">https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5784/16540</a>
+                        </div>
+                  </dd>
+               </dl>
+            </section>
+            <section id="teildossier" class="border-t border-gray-200 pt-6">
+               <h2>Teildossier</h2>
+               <div id="teildossier-a">
+                  <p><span class="me-2 font-semibold">a.</span>Aus der Textentstehung und Textordnung (d.h. diachron und synchron bestimmte) virtuelle
+                     Zusammenstellung mehrerer <a class="ref " href="#traeger-a">Träger (a.)</a>. Entlang einer zeitlichen Achse angeordnet, können mehrere Teildossiers die Abfolge
+                     der Textentstehung auf materieller Ebene darstellen. Einzelne Teildossiers tragen
+                     Textausschnitte in Form von 1..n Textstufen (Grundschicht, kohärente Korrekturschichten).</p>
+               </div>
+               <div id="teildossier-b">
+                  <p><span class="me-2 font-semibold">b.</span>(Projektintern, vom Datenmodell induziert) Virtuelle Zusammenstellung mehrerer <a class="ref " href="#traeger-b">Träger (b.)</a>, in diesem Fall zumeist: die die publizierte <a class="ref " href="#textStufe">Stufe</a> derjenigen Texte tragen, die in einem genetischen / intertextuellen Verhältnis zum
+                     <a class="ref " href="#werk">Werk</a> „Der Hort der Republik“ stehen.</p>
+               </div>
+               <dl>
+                  <dt>Kategorien</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>avant-texte vs. Text vs. rekonstruierter avant-texte vs. erweiterter avant-texte</li>
+                           <li>Zugehörigkeit zur Textmontage vs. zum kontinuierlichen Text (vs. zum Paratext)</li>
+                           <li>Vor / nach dem Umbruch (im Fall von Druckfahnen)</li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Kardinalität (Verhältnis zu anderen Begriffen)</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>Verhältnis zum <a class="ref " href="#traeger">Träger</a>: <span class="whitespace-nowrap">1:1..n</span></li>
+                           <li>Verhältnis zur <a class="ref " href="#teildossierTranskription">Teildossier-Transkription</a>: <span class="whitespace-nowrap">1:1</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Mapping auf externe Modelle</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>
+                              <a class="ref " href="https://w3id.org/geno#GeneticDossier">
+                                 Genetic dossier
+                                 </a> (<a class="ref " href="#src-geno">GENO</a>)
+                              <span class="text-gray-600"> – weiterer Begriff</span></li>
+                           <li>
+                              <a class="ref " href="https://lexiconse.uantwerpen.be/lexicon/geneticDossier.html">
+                                 genetic dossier
+                                 </a> (<a class="ref " href="#src-lexiconse">LexiconSE</a>)
+                              <span class="text-gray-600"> – weiterer Begriff</span></li>
+                           <li>
+                              <a class="ref " href="http://www.w3.org/ns/prov#Collection">
+                                 Collection
+                                 </a> (<a class="ref " href="#src-prov">PROV-O</a>)
+                              <span class="text-gray-600"> – weiterer Begriff [cert: medium]</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Baserow-Tabelle (Name und URL)</dt>
+                  <dd class="break-words">
+                     <div>
+                        <code class="before:content-none after:content-none">sub_dossiers</code> – <a class="ref " href="https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5779/16533">https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5779/16533</a>
+                        </div>
+                  </dd>
+               </dl>
+            </section>
+            <section id="transkription" class="border-t border-gray-200 pt-6">
+               <h2>Transkription</h2>
+               <div>
+                  <p>Regelgeleitete Entzifferung des Texts eines <a class="ref " href="#faksimile">Faksimiles</a>, im Projektkontext: als TEI-XML</p>
+               </div>
+               <dl>
+                  <dt>Kardinalität (Verhältnis zu anderen Begriffen)</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>Verhältnis zur <a class="ref " href="#teildossierTranskription">Teildossier-Transkription</a>: <span class="whitespace-nowrap">1..n:1</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Mapping auf externe Modelle</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>
+                              <a class="ref " href="http://e-editiones.ch/ontology/text#TranscribedText">
+                                 transcribed text
+                                 </a> (<a class="ref " href="#src-eed">e-editiones</a>)
+                              <span class="text-gray-600"> – weiterer Begriff</span></li>
+                           <li>
+                              <a class="ref " href="https://lexiconse.uantwerpen.be/lexicon/transcription.html">
+                                 transcription
+                                 </a> (<a class="ref " href="#src-lexiconse">LexiconSE</a>)
+                              <span class="text-gray-600"> – nahestehender Begriff</span></li>
+                           <li>
+                              <a class="ref " href="https://www.digitale-edition.at/o:konde.197">
+                                 Transkription
+                                 </a> (<a class="ref " href="#src-konde">KONDE</a>)
+                              <span class="text-gray-600"> – nahestehender Begriff</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Baserow-Tabelle (Name und URL)</dt>
+                  <dd class="break-words">
+                     <div>
+                        <code class="before:content-none after:content-none">facs</code> – <a class="ref " href="https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5778/16532">https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5778/16532</a>
+                        </div>
+                  </dd>
+                  <dt>TEI-Element(e) im Projektschema</dt>
+                  <dd class="break-words">
+                     <div>
+                        <code class="before:content-none after:content-none">&lt;text&gt;</code>/<code class="before:content-none after:content-none">&lt;body&gt;</code>
+                        </div>
+                  </dd>
+               </dl>
+            </section>
+            <section id="teildossierTranskription" class="border-t border-gray-200 pt-6">
+               <h2>Teildossier-Transkription</h2>
+               <div>
+                  <p>Zusammenstellung der <a class="ref " href="#transkription">Transkriptionen</a> von <a class="ref " href="#traeger">Trägern</a>, die gemeinsam ein <a class="ref " href="#teildossier">Teildossier</a> ergeben. Eine Teildossier-Transkription entspricht damit einem Teildossier und enthält
+                     dessen sämtliche <a class="ref " href="#textStufe">Textstufen</a> vollständig.</p>
+               </div>
+               <dl>
+                  <dt>Kategorien</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>enthält Anzahl an <a class="ref " href="#textStufe">Textstufen</a>: 1 vs. &gt;1</li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Kardinalität (Verhältnis zu anderen Begriffen)</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>Verhältnis zur <a class="ref " href="#transkription">Transkription</a>: <span class="whitespace-nowrap">1..n:1</span></li>
+                           <li>Verhältnis zur <a class="ref " href="#textStufe">Textstufe</a>: <span class="whitespace-nowrap">1:1..n</span></li>
+                           <li>Verhältnis zum <a class="ref " href="#teildossier">Teildossier</a>: <span class="whitespace-nowrap">1:1</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Baserow-Tabelle (Name und URL)</dt>
+                  <dd class="break-words">
+                     <div>
+                        <code class="before:content-none after:content-none">sub_dossiers</code> – <a class="ref " href="https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5779/16533">https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5779/16533</a>
+                        </div>
+                  </dd>
+               </dl>
+            </section>
+            <section id="textStufe" class="border-t border-gray-200 pt-6">
+               <h2>Textstufe</h2>
+               <div>
+                  <p>Eine einer <a class="ref " href="#teildossierTranskription">Teildossier-Transkription</a> entnehmbare Zeichenfolge, die dieser im Umfang entspricht und den Zustand des in
+                     ihr enthaltenen Texts zu einem bestimmten Zeitpunkt repräsentiert. Kann das <a class="ref " href="#werk">Werk</a> vollständig oder unvollständig enthalten.</p>
+               </div>
+               <dl>
+                  <dt>Kategorien</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>vollständig y/n</li>
+                           <li>enthält lokale Schichten y/n</li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Identifikatoren</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>synchrone Einordnung</li>
+                           <li>diachrone Einordnung</li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Kardinalität (Verhältnis zu anderen Begriffen)</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>Verhältnis zum <a class="ref " href="#teildossier">Teildossier</a>: <span class="whitespace-nowrap">1..n:1</span></li>
+                           <li>Verhältnis zum <a class="ref " href="#segment">Segment</a>: <span class="whitespace-nowrap">1:1..n</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Mapping auf externe Modelle</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>P. Sahle, Text-Rad: TextF</li>
+                           <li>(Vollständige Textstufe:) F2 Expression / F3 Manifestation</li>
+                        </ul>
+                        </div>
+                     <div>
+                        
+                        <ul>
+                           <li>
+                              <a class="ref " href="https://www.edlex.de/index.php?title=Textstufe">
+                                 Textstufe
+                                 </a> (<a class="ref " href="#src-edlex">Edlex</a>)
+                              <span class="text-gray-600"> – nahestehender Begriff</span></li>
+                           <li>
+                              <a class="ref " href="https://lexiconse.uantwerpen.be/lexicon/textStage.html">
+                                 text (stage)
+                                 </a> (<a class="ref " href="#src-lexiconse">LexiconSE</a>)
+                              <span class="text-gray-600"> – nahestehender Begriff</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Baserow-Tabelle (Name und URL)</dt>
+                  <dd class="break-words">
+                     <div>
+                        <code class="before:content-none after:content-none">stages</code> – <a class="ref " href="https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5782/16538">https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5782/16538</a>
+                        </div>
+                  </dd>
+               </dl>
+            </section>
+            <section id="segment" class="border-t border-gray-200 pt-6">
+               <h2>Segment</h2>
+               <div>
+                  <p>Teil einer <a class="ref " href="#textStufe">Textstufe</a>, definiert durch grammatikalisch, strukturell oder genetisch bedingte Grenzen. Im
+                     Projektkontext: Textmontage-Elemente oder Absätze im Fließtext stellen strukturell
+                     definierte, Sätze stellen grammatikalisch definierte, Zeitungszitate (oft quer zu
+                     Absatz- oder Satzgrenzen) aus der Textgenese resultierende Segmente dar. Korrespondierende
+                     Segmente über mehrere <a class="ref " href="#textStufe">Textstufen</a> hinweg repräsentieren die Textgenese in textueller Hinsicht.</p>
+               </div>
+               <dl>
+                  <dt>Kategorien</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>Definitionsgrundlage (strukturell, grammatikalisch, genetisch)</li>
+                           <li>Zugehörigkeit zur Textmontage vs. zum kontinuierlichen Text (vs. zum Paratext – Titel
+                              S. 1)</li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Identifikatoren</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>synchrone Einordnung</li>
+                           <li>diachrone Einordnung</li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Kardinalität (Verhältnis zu anderen Begriffen)</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>Verhältnis zur <a class="ref " href="#textStufe">Textstufe</a></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Mapping auf externe Modelle</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>
+                              <a class="ref " href="https://lexiconse.uantwerpen.be/lexicon/segment.html">
+                                 segment
+                                 </a> (<a class="ref " href="#src-lexiconse">LexiconSE</a>)
+                              <span class="text-gray-600"> – nahestehender Begriff</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Baserow-Tabelle (Name und URL)</dt>
+                  <dd class="break-words">
+                     <div>
+                        <code class="before:content-none after:content-none">macro_segments</code> – <a class="ref " href="https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5783/16539">https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5783/16539</a>
+                        </div>
+                  </dd>
+               </dl>
+            </section>
+            <section id="textSchicht" class="border-t border-gray-200 pt-6">
+               <h2>Textschicht</h2>
+               <div>
+                  <p>Eine aus einem distinkten Arbeitsschritt in der Textentstehung bestehende Zusammenstellung
+                     von Eingriffen; kann lokal begrenzt oder über ein ganzes <a class="ref " href="#teildossier">Teildossier</a> kohärent sein und damit eine <a class="ref " href="#textStufe">Textstufe</a> repräsentieren. Die Grundschicht entspricht etwa der jeweils ersten Textstufe eines
+                     Teildossiers.</p>
+               </div>
+               <dl>
+                  <dt>Kategorien</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>entspricht einer Textstufe y/n</li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Kardinalität (Verhältnis zu anderen Begriffen)</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>Verhältnis zur <a class="ref " href="#textStufe">Textstufe</a>: <span class="whitespace-nowrap">1..n:1</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Mapping auf externe Modelle</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>
+                              <a class="ref " href="https://www.edlex.de/index.php?title=Revisionsschicht">
+                                 Revisionsschicht
+                                 </a> (<a class="ref " href="#src-edlex">Edlex</a>)
+                              <span class="text-gray-600"> – engerer Begriff</span></li>
+                           <li>
+                              <a class="ref " href="https://lexiconse.uantwerpen.be/lexicon/writingStage.html">
+                                 writing stage
+                                 </a> (<a class="ref " href="#src-lexiconse">LexiconSE</a>)
+                              <span class="text-gray-600"> – nahestehender Begriff</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+               </dl>
+            </section>
+            <section id="werk" class="border-t border-gray-200 pt-6">
+               <h2>Werk</h2>
+               <div>
+                  <p>Im Projektkontext: Zusammenstellung mehrerer textgenetisch oder stemmatologisch zusammengehöriger
+                     <a class="ref " href="#textStufe">Textstufen</a>.</p>
+               </div>
+               <dl>
+                  <dt>Kardinalität (Verhältnis zu anderen Begriffen)</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>Verhältnis zur <a class="ref " href="#textStufe">Textstufe</a>: <span class="whitespace-nowrap">1:1..n</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Mapping auf externe Modelle</dt>
+                  <dd class="break-words">
+                     <div>
+                        
+                        <ul>
+                           <li>P. Sahle, Text-Rad: TextW</li>
+                           <li>F1 Work / F2 Expression</li>
+                        </ul>
+                        </div>
+                     <div>
+                        
+                        <ul>
+                           <li>
+                              <a class="ref " href="https://lexiconse.uantwerpen.be/lexicon/textWork.html">
+                                 text (work)
+                                 </a> (<a class="ref " href="#src-lexiconse">LexiconSE</a>)
+                              <span class="text-gray-600"> – nahestehender Begriff</span></li>
+                           <li>
+                              <a class="ref " href="https://cidoc-crm.org/sites/default/files/LRMoo_V1.1.1.pdf#page=30">
+                                 F1 Work
+                                 </a> (<a class="ref " href="#src-lrmoo">LRMoo</a>)
+                              <span class="text-gray-600"> – weiterer Begriff [cert: medium]</span></li>
+                           <li>
+                              <a class="ref " href="http://purl.org/critical-edition-ontology#F1_Work">
+                                 F1 Work
+                                 </a> (<a class="ref " href="#src-ceo">CEO</a>)
+                              <span class="text-gray-600"> – weiterer Begriff [cert: medium]</span></li>
+                        </ul>
+                        </div>
+                  </dd>
+                  <dt>Baserow-Tabelle (Name und URL)</dt>
+                  <dd class="break-words">
+                     <div>
+                        <code class="before:content-none after:content-none">works</code> – <a class="ref " href="https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5794/16550">https://baserow.acdh-dev.oeaw.ac.at/database/1448/table/5794/16550</a>
+                        </div>
+                  </dd>
+               </dl>
+            </section>
+            <section id="mappingSources" class="border-t border-gray-200 pt-6">
+               <h2>Für das Mapping genutzte Ressourcen</h2>
+               <ul>
+                  <li id="src-eed">
+                     Hans Cools; Hugues Marchal; Roberta Padlina (Universities of Basel, Bern and Zürich): <cite class="italic">Scholarly Editing: An ontology about scientific editing</cite>. <a class="ref " href="http://e-editiones.ch/ontology/scholarly-editing">http://e-editiones.ch/ontology/scholarly-editing</a> (imported modules: <a class="ref " href="http://e-editiones.ch/ontology/information-carrier">information-carrier</a>, <a class="ref " href="http://e-editiones.ch/ontology/text">text</a>, <a class="ref " href="http://e-editiones.ch/ontology/document">document</a>) [<span class="date">2026-10-12</span>]
+                     </li>
+                  <li id="src-lrmoo">
+                     Chryssoula Bekiari; Martin Doerr; Patrick Le Bœuf; Pat Riva (eds.) (IFLA LRMoo Working Group / CIDOC CRM Special Interest Group): <cite class="italic">LRMoo: Object-oriented definition and mapping from the IFLA Library Reference Model</cite>, version 1.1.1. <a class="ref " href="https://cidoc-crm.org/sites/default/files/LRMoo_V1.1.1.pdf">https://cidoc-crm.org/sites/default/files/LRMoo_V1.1.1.pdf</a> [<span class="date">2026-10-12</span>]
+                     </li>
+                  <li id="src-ceo">
+                     Chiara Martignano: <cite class="italic">Critical Edition Ontology (CEO)</cite>. <a class="ref " href="https://chiaramartignano.github.io/critical-edition-ontology">https://chiaramartignano.github.io/critical-edition-ontology</a> [<span class="date">2026-10-12</span>]
+                     </li>
+                  <li id="src-edlex">
+                     Roland S. Kamzelak (Begründer): <cite class="italic">Editionslexikon Edlex</cite>. <a class="ref " href="https://edlex.de">https://edlex.de</a> [<span class="date">2026-10-12</span>]
+                     </li>
+                  <li id="src-cao">
+                     Francesca Giovannetti: <cite class="italic">The Critical Apparatus Ontology (CAO)</cite>, release 2019-07-08. <a class="ref " href="https://fgiovannetti.github.io/cao/">https://fgiovannetti.github.io/cao/</a> [<span class="date">2026-10-12</span>]
+                     </li>
+                  <li id="src-geno">
+                     Elena Spadini; Alessio Christen: <cite class="italic">GENO, the Genetic Networks Ontology</cite>. <a class="ref " href="https://gen-o.github.io">https://gen-o.github.io</a> [<span class="date">2026-10-12</span>]
+                     </li>
+                  <li id="src-hmml">
+                     Hill Museum &amp; Manuscript Library (HMML): <cite class="italic">Lexicon Terms and Search: Terms used in manuscript studies</cite>. <a class="ref " href="https://hmmlschool.org/lexicon">https://hmmlschool.org/lexicon</a> [<span class="date">2026-10-12</span>]
+                     </li>
+                  <li id="src-interpares">
+                     Luciana Duranti; Victoria Lemieux; Richard Pearce-Moses (eds.) (InterPARES Trust): <cite class="italic">InterPARES Trust – Terminology Database</cite>. <a class="ref " href="https://interparestrust.org/terminology">https://interparestrust.org/terminology</a> [<span class="date">2026-10-12</span>]
+                     </li>
+                  <li id="src-lexiconse">
+                     Wout Dillen (Centre for Manuscript Genetics, Universiteit Antwerpen; European Society for Textual
+                     Scholarship): <cite class="italic">LexiconSE: A Lexicon for Scholarly Editing</cite>. <a class="ref " href="https://lexiconse.uantwerpen.be/lexicon">https://lexiconse.uantwerpen.be/lexicon</a> [<span class="date">2026-10-12</span>]
+                     </li>
+                  <li id="src-tei">
+                     TEI Consortium: <cite class="italic">TEI Guidelines, Appendix C: Elements</cite>, P5 version 4.12.0. <a class="ref " href="https://tei-c.org/release/doc/tei-p5-doc/en/html/REF-ELEMENTS.html">https://tei-c.org/release/doc/tei-p5-doc/en/html/REF-ELEMENTS.html</a> [<span class="date">2026-10-12</span>]
+                     </li>
+                  <li id="src-pls">
+                     Caroline Macé; Philipp Roelli (eds.); Odd Einar Haugen (Studia Stemmatologica): <cite class="italic">Parvum lexicon stemmatologicum: A brief lexicon of stemmatology</cite>. <a class="ref " href="https://wiki.helsinki.fi/xwiki/bin/view/stemmatology">https://wiki.helsinki.fi/xwiki/bin/view/stemmatology</a> [<span class="date">2026-10-12</span>]
+                     </li>
+                  <li id="src-prov">
+                     Timothy Lebo; Satya Sahoo; Deborah McGuinness (eds.) (W3C Provenance Working Group): <cite class="italic">PROV-O: The PROV Ontology</cite>. W3C Recommendation 30 April 2013. <a class="ref " href="https://www.w3.org/TR/2013/REC-prov-o-20130430/">https://www.w3.org/TR/2013/REC-prov-o-20130430/</a> [<span class="date">2026-10-12</span>]
+                     </li>
+                  <li id="src-konde">
+                     Weißbuch „Digitale Edition“ (KONDE – Kompetenznetzwerk Digitale Edition): <cite class="italic">Begriffe</cite>. <a class="ref " href="https://www.digitale-edition.at/archive/objects/context:konde/methods/sdef:Context/get?mode=terms">https://www.digitale-edition.at/archive/objects/context:konde/methods/sdef:Context/get?mode=terms</a> [<span class="date">2026-10-12</span>]
+                     </li>
+               </ul>
+            </section>
+         </div>
+      </main>
+      <footer  class="py-4 mt-8 border-t border-gray-200">
+         <div class="container py-8 flex flex-col gap-y-12">
+            <ul role="list">
+               <li>
+                  <div><a href="https://www.fwf.ac.at"><img width="250" class="block" alt="" src="/hdr-static-dev/images/logos/fwf/de/FWF_Logo_Zusatz_Blau_RGB_DE.svg"><span class="sr-only">FWF — Österreichischer Wissenschaftsfonds</span></a><p class="prose text-xs">Diese Forschung wurde gänzlich oder teilweise durch den Österreichischen Wissenschaftsfonds
+                        (FWF) finanziert. 10.55776/PAT4713925.</p>
+                  </div>
+               </li>
+            </ul>
+            <div class="flex flex-col items-center gap-12 lg:flex-row justify-between">
+               <div aria-labelledby="citation-label" class="max-w-[80ch] text-left text-sm border-gray-200 text-gray-700">
+                  <dl>
+                     <dt id="citation-label" class="mb-1 font-semibold text-gray-900">Zitiervorschlag</dt>
+                     <dd><cite class="italic">Karl Kraus: Der Hort der Republik – Digitale Genetische Edition</cite>,
+                         herausgegeben von Bernhard Oberreither (<a href="https://hort-der-republik.github.io/hdr-static-dev/de/glossary.html">https://hort-der-republik.github.io/hdr-static-dev/de/glossary.html</a>) </dd>
+                  </dl>
+               </div>
+               <div><a href="https://github.com/hort-der-republik/hdr-static" class="text-gray-700 hover:text-gray-900"><i aria-hidden="true" class="icon-[simple-icons--github] text-3xl"></i><span class="sr-only">GitHub repo</span></a></div>
+            </div>
+         </div>
+      </footer>
+   </body>
+</html>
